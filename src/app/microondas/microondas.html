@@ -1,0 +1,44 @@
+<div class="microondas">
+
+  <!-- PORTA -->
+  <div class="porta">
+    <div class="vidro">
+      🍕
+    </div>
+  </div>
+
+  <!-- PAINEL -->
+  <div class="painel">
+
+    <!-- VISOR -->
+    <div class="visor">
+      {{ tempo }}
+    </div>
+
+    <!-- BOTÕES -->
+    <div class="teclado">
+
+      <button (click)="adicionarNumero('1')">1</button>
+      <button (click)="adicionarNumero('2')">2</button>
+      <button (click)="adicionarNumero('3')">3</button>
+
+      <button (click)="adicionarNumero('4')">4</button>
+      <button (click)="adicionarNumero('5')">5</button>
+      <button (click)="adicionarNumero('6')">6</button>
+
+      <button (click)="adicionarNumero('7')">7</button>
+      <button (click)="adicionarNumero('8')">8</button>
+      <button (click)="adicionarNumero('9')">9</button>
+
+      <button (click)="adicionar30()">+30s</button>
+      <button (click)="adicionarNumero('0')">0</button>
+      <button (click)="adicionar1Min()">+1min</button>
+
+      <button class="cancelar" (click)="limpar()">C</button>
+      <button class="start" (click)="iniciar()">Start</button>
+
+    </div>
+
+  </div>
+
+</div>

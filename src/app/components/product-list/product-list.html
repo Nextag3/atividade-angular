@@ -1,0 +1,23 @@
+<div class="shop-container">
+  <header>
+    <h1>Senai Store <span>Angular</span></h1>
+    <p>Selecione um item para ver detalhes</p>
+  </header>
+
+  <div class="button-grid">
+    <button *ngFor="let p of produtos" (click)="selecionar(p)" [class.active]="produtoSelecionado === p">
+      {{ p.nome }}
+    </button>
+  </div>
+
+  <div class="detail-section">
+    <app-product-card 
+      *ngIf="produtoSelecionado" 
+      [produto]="produtoSelecionado">
+    </app-product-card>
+    
+    <div *ngIf="!produtoSelecionado" class="empty-state">
+      <p>Aguardando seleção...</p>
+    </div>
+  </div>
+</div>

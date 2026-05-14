@@ -1,0 +1,39 @@
+.shop-container {
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  header {
+    margin-bottom: 30px;
+    h1 { color: #2c3e50; font-size: 2.5rem; span { color: #dd0031; } }
+  }
+
+  .button-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+
+    button {
+      padding: 12px 24px;
+      border: 2px solid #3498db;
+      background: white;
+      color: #3498db;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+
+      &:hover { background: #3498db; color: white; }
+      &.active { background: #2c3e50; border-color: #2c3e50; color: white; }
+    }
+  }
+
+  .empty-state {
+    padding: 50px;
+    border: 2px dashed #ccc;
+    color: #999;
+    border-radius: 15px;
+  }
+}
